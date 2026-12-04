@@ -1,5 +1,6 @@
 Hi, I'm Jose Arturo 👋
-Project Manager with a engineering background, moving into Technical Project Management, Program Management and data analytics. My background is in global-scale project management, product deployments, quality systems (Six Sigma, DMAIC, FMEA, DFM), and manufacturing operations. I'm now building my data skills with SQL and Python, and a Technical Program Manager specialization.
+Project Manager with an engineering background, moving into Technical Project Management, Program Management and Data Analytics.
+My background is in global-scale project management, product deployments, quality systems (Six Sigma, DMAIC, FMEA, DFM) and manufacturing operations. I'm now building my data skills with SQL and Python, and a Technical Program Manager specialization.
 About me
 🏭 Previously at HP Inc., Solera and Medtronic, working on product transfers, yield improvement and supplier quality
 💼 Currently working as a Project Manager
@@ -16,7 +17,7 @@ Skills
 Area	Tools and methods
 Data	SQL (PostgreSQL), Python (Pandas), Excel
 Quality and process	Six Sigma, DMAIC, FMEA, DFM
-Project management	Cross-functional projects, Jira, SAP, Clickup
+Project management	Cross-functional projects, Jira, SAP, ClickUp
 Languages	Spanish (native), English (professional)
 Connect
 LinkedIn
